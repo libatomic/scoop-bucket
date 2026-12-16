@@ -1,5 +1,5 @@
 {
-  "version": "2.3.0-rc.19",
+  "version": "2.3.0-rc.20",
   "description": "Whole Passport on one computer: server, web apps, inbox, Stripe simulator",
   "homepage": "https://github.com/libatomic/passport-releases",
   "license": {
@@ -12,14 +12,14 @@
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/libatomic/passport-releases/releases/download/v2.3.0-rc.19/passport-2.3.0-rc.19-windows-amd64.zip",
-      "hash": "10bb8d084e536a89e7bc1672137e06ec5aafdf43efb4fc8e6badb35e9393a6ee",
-      "extract_dir": "passport-2.3.0-rc.19-windows-amd64"
+      "url": "https://github.com/libatomic/passport-releases/releases/download/v2.3.0-rc.20/passport-2.3.0-rc.20-windows-amd64.zip",
+      "hash": "c8778a808f32431f9c0473ff35f6365e6ec2dcf4474f0c319d51061d0af472eb",
+      "extract_dir": "passport-2.3.0-rc.20-windows-amd64"
     },
     "arm64": {
-      "url": "https://github.com/libatomic/passport-releases/releases/download/v2.3.0-rc.19/passport-2.3.0-rc.19-windows-arm64.zip",
-      "hash": "5b941b8f183827acf1c1fdcfb1ecfc740aa9a70e2df75c3d777401527075e949",
-      "extract_dir": "passport-2.3.0-rc.19-windows-arm64"
+      "url": "https://github.com/libatomic/passport-releases/releases/download/v2.3.0-rc.20/passport-2.3.0-rc.20-windows-arm64.zip",
+      "hash": "fdd824adfaef0e706f4ea9f929283e52044e7eac63edf60c09c8ea50c0ad87cd",
+      "extract_dir": "passport-2.3.0-rc.20-windows-arm64"
     }
   },
   "bin": "bin\\passport.exe",

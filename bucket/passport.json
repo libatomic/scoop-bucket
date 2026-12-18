@@ -1,5 +1,5 @@
 {
-  "version": "2.3.0-rc.22",
+  "version": "2.3.0-rc.23",
   "description": "Whole Passport on one computer: server, web apps, inbox, Stripe simulator",
   "homepage": "https://github.com/libatomic/passport-releases",
   "license": {
@@ -12,14 +12,14 @@
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/libatomic/passport-releases/releases/download/v2.3.0-rc.22/passport-2.3.0-rc.22-windows-amd64.zip",
-      "hash": "a1f6fe831aabbc82173987e7a95b9a30069b36afec0b3f3b5e866036474b1439",
-      "extract_dir": "passport-2.3.0-rc.22-windows-amd64"
+      "url": "https://github.com/libatomic/passport-releases/releases/download/v2.3.0-rc.23/passport-2.3.0-rc.23-windows-amd64.zip",
+      "hash": "ca4d013079175cb114c8dc2888422ea8fec027989bed5510046aeed6df728ece",
+      "extract_dir": "passport-2.3.0-rc.23-windows-amd64"
     },
     "arm64": {
-      "url": "https://github.com/libatomic/passport-releases/releases/download/v2.3.0-rc.22/passport-2.3.0-rc.22-windows-arm64.zip",
-      "hash": "29b4b23abdb3d2a713d2533b6d8c77ca5877cb7293ff78e5ed52851d1f291642",
-      "extract_dir": "passport-2.3.0-rc.22-windows-arm64"
+      "url": "https://github.com/libatomic/passport-releases/releases/download/v2.3.0-rc.23/passport-2.3.0-rc.23-windows-arm64.zip",
+      "hash": "490db7c5a495db28c334cbe0f95147394be5034ac11b428563d2863b30f7df72",
+      "extract_dir": "passport-2.3.0-rc.23-windows-arm64"
     }
   },
   "bin": "bin\\passport.exe",
